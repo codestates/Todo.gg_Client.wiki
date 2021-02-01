@@ -1,1 +1,2 @@
-![스크린샷, 2021-01-11 10-15-45](https://user-images.githubusercontent.com/59241017/104140706-0ec84c00-53f6-11eb-841f-d54b2853a0e2.png)
+![Todo gg (1)](https://user-images.githubusercontent.com/59241017/106450530-a3d7d580-64c8-11eb-967e-4fd63fc4e8c0.png)
+
