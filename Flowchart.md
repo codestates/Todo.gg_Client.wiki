@@ -1,1 +1,1 @@
-![스크린샷, 2021-01-11 10-15-53](https://user-images.githubusercontent.com/59241017/104140731-2dc6de00-53f6-11eb-8a01-9dc7dbc11fd0.png)
+![image (2)](https://user-images.githubusercontent.com/59241017/106450560-acc8a700-64c8-11eb-81da-fc127f842982.png)
